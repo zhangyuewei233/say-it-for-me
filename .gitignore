@@ -1,0 +1,20 @@
+# Python and packaging output
+__pycache__/
+*.py[cod]
+.venv/
+/build/
+/dist/
+
+# Machine-specific settings and credentials
+.env
+.env.*
+config.json
+*.log
+/log.txt
+/log.*.txt
+
+# Local debugging screenshots
+/hud-*.png
+/s[1-8].png
+/t_*.png
+/settings-window.png
